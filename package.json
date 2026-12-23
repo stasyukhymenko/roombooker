@@ -1,0 +1,13 @@
+{
+  "name": "roombooker",
+  "version": "1.0.0",
+  "description": "RoomBooker diploma web project",
+  "main": "index.js",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "seed:admin": "npm run seed:admin --prefix server"
+  },
+  "private": true
+}
